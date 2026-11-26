@@ -1,0 +1,19 @@
+# Secrets & env locaux
+.env
+*.env
+agbalepedogan-backend/.env
+
+# Backend Java / Maven / IDE
+agbalepedogan-backend/target/
+agbalepedogan-backend/.idea/
+*.iml
+
+# Frontend Angular
+college-frontend/node_modules/
+college-frontend/dist/
+college-frontend/.angular/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,1 @@
+Deposer ici les photos (jpg/png), puis renseigner leur chemin dans src/app/core/gallery.config.ts

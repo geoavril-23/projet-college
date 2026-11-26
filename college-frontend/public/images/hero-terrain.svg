@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0.0" width="900" height="100.0" fill="#15803d"/><rect x="0" y="100.0" width="900" height="100.0" fill="#16a34a"/><rect x="0" y="200.0" width="900" height="100.0" fill="#15803d"/><rect x="0" y="300.0" width="900" height="100.0" fill="#16a34a"/><rect x="0" y="400.0" width="900" height="100.0" fill="#15803d"/><rect x="0" y="500.0" width="900" height="100.0" fill="#16a34a"/><rect x="0" y="600.0" width="900" height="100.0" fill="#15803d"/><rect x="0" y="700.0" width="900" height="100.0" fill="#16a34a"/><rect x="0" y="800.0" width="900" height="100.0" fill="#15803d"/><rect x="0" y="900.0" width="900" height="100.0" fill="#16a34a"/><g fill="none" stroke="#fff" stroke-width="5" opacity=".9">
+<rect x="54.0" y="54.0" width="792.0" height="892.0" rx="6"/>
+<line x1="54.0" y1="500.0" x2="846.0" y2="500.0"/>
+<circle cx="450.0" cy="500.0" r="126.00000000000001"/>
+<rect x="252.00000000000003" y="54.0" width="396.0" height="140.0"/>
+<rect x="252.00000000000003" y="806.0" width="396.0" height="140.0"/>
+<rect x="342.0" y="54.0" width="216.0" height="60.0"/>
+<rect x="342.0" y="886.0" width="216.0" height="60.0"/>
+</g><circle cx="450.0" cy="500.0" r="9" fill="#fff"/></svg>

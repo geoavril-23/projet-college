@@ -1,0 +1,54 @@
+/* Ajouts spécifiques au projet (le design de base vient de template.css) */
+.logo-sub { display: block; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: var(--clr-text-muted); font-weight: 600; margin-top: 3px; }
+.hw-logo { display: inline-flex; align-items: center; gap: .6rem; }
+.hw-logo-text { display: flex; flex-direction: column; line-height: 1; }
+.footer-hw .logo-sub { color: rgba(255,255,255,.6); }
+
+.page-hero { padding: 150px 0 60px; text-align: center;
+  background: radial-gradient(circle at 85% 0%, var(--clr-primary-light), transparent 55%), var(--clr-bg); }
+.page-hero h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2rem, 4.5vw, 3.2rem); margin: 1rem 0 .6rem; }
+.page-hero p { color: var(--clr-text-muted); max-width: 620px; margin: 0 auto; }
+
+.svc-img { position: absolute; inset: 0; display: grid; place-items: center; font-size: 4rem; color: #fff; }
+.svc-SPORT { background: linear-gradient(135deg, #16a34a, #0f7a37); }
+.svc-ACADEMIQUE { background: linear-gradient(135deg, #2563eb, #1e40af); }
+.svc-VIE_SCOLAIRE { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.svc-INFRASTRUCTURE { background: linear-gradient(135deg, #0ea5e9, #0369a1); }
+
+.chip { border: 1.5px solid #e2e8f0; background: #fff; border-radius: 999px; padding: .45rem 1.1rem; font-weight: 600; font-size: .9rem; cursor: pointer; transition: all .2s; }
+.chip:hover { border-color: var(--clr-primary); }
+.chip.active { background: var(--clr-primary); color: #fff; border-color: var(--clr-primary); }
+
+.event-card { display: flex; gap: 1.6rem; align-items: center; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow-soft); padding: 1.8rem; border-left: 6px solid var(--clr-secondary); }
+.event-date { background: var(--clr-primary); color: #fff; border-radius: var(--radius-sm); padding: 1rem 1.4rem; text-align: center; min-width: 120px; }
+.event-date .day { display: block; font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; line-height: 1; }
+.event-date .month { text-transform: uppercase; font-size: .8rem; letter-spacing: .06em; }
+@media (max-width: 600px) { .event-card { flex-direction: column; text-align: center; } }
+
+.state-msg { text-align: center; color: var(--clr-text-muted); padding: 2rem 0; }
+.state-msg.error { color: #b3261e; }
+
+/* ---- Accueil : bandeau inauguration ---- */
+.inaug { position: relative; overflow: hidden; border-radius: var(--radius); padding: 3rem; color: #fff;
+  background: linear-gradient(135deg, #0f7a37, #16a34a 60%, #15803d); box-shadow: var(--shadow-lift); }
+.inaug::before { content: ""; position: absolute; inset: 0; opacity: .12;
+  background: repeating-linear-gradient(90deg, #fff 0 2px, transparent 2px 70px); }
+.inaug > * { position: relative; }
+.inaug h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.7rem, 3.4vw, 2.6rem); color: #fff; }
+.inaug .lead-text { opacity: .93; max-width: 560px; }
+.inaug-date { display: inline-flex; align-items: center; gap: 1rem; background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.3); border-radius: var(--radius-sm); padding: .8rem 1.2rem; margin: 1rem 0 1.4rem; }
+.inaug-date .day { font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; line-height: 1; }
+.inaug-date small { display: block; opacity: .9; text-transform: uppercase; letter-spacing: .06em; font-size: .75rem; }
+.inaug-benefit { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); border-radius: var(--radius-sm); padding: 1rem 1.2rem; display: flex; gap: .9rem; align-items: center; margin-bottom: .9rem; }
+.inaug-benefit i { font-size: 1.6rem; color: var(--clr-secondary); }
+.inaug-benefit strong { display: block; }
+.inaug-benefit span { font-size: .88rem; opacity: .9; }
+@media (max-width: 600px) { .inaug { padding: 2rem 1.4rem; } }
+
+/* ---- Accueil : galerie ---- */
+.gallery-tile { position: relative; border-radius: var(--radius-sm); overflow: hidden; aspect-ratio: 4/3; background: linear-gradient(135deg, var(--clr-primary-light), #bbf7d0); display: grid; place-items: center; text-align: center; color: var(--clr-primary-dark); box-shadow: var(--shadow-soft); }
+.gallery-tile i { font-size: 2.2rem; display: block; margin-bottom: .3rem; }
+.gallery-tile small { display: block; opacity: .75; }
+.gallery-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.gallery-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: .7rem 1rem; background: linear-gradient(transparent, rgba(11,18,32,.75)); color: #fff; font-weight: 600; text-align: left; }
+.gallery-tile.empty .gallery-cap { background: none; color: var(--clr-primary-dark); text-align: center; position: static; padding: 0; }
